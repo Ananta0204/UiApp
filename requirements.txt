@@ -1,0 +1,5 @@
+flet==1.1.4
+flet-web==1.1.4
+flet-map==1.1.4
+pydantic==2.14.4
+openai==3.74.1
